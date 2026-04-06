@@ -24,4 +24,5 @@ Note: I have not yet 3D printed a case for the display, I am currently working o
 
 <h1>Hardware Links</h1> 
 E-Ink Display: https://www.amazon.com/4-2inch-Module-Communicating-Resolution-Controller/dp/B074NR1SW2/ref=sr_1_1?sr=8-1
+
 Esp32: https://www.amazon.com/dp/B0718T232Z
